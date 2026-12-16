@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Hole Visualization Project</title>
+
+<style>
+:root {
+    --bg: #0b0d12;
+    --panel: #131823;
+    --panel-hover: #1b2230;
+    --text: #e8ecf4;
+    --muted: #9ba8bf;
+    --accent: #66b3ff;
+    --border: #293243;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Segoe UI, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+nav {
+    background: rgba(0,0,0,0.35);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: auto;
+    padding: 1rem 2rem;
+    display: flex;
+    gap: 2rem;
+}
+
+.hero {
+    min-height: 70vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    /* Placeholder image */
+    background:
+        linear-gradient(
+            rgba(0,0,0,.45),
+            rgba(0,0,0,.65)
+        ),
+        url("images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 900px;
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: var(--muted);
+}
+
+.buttons {
+    margin-top: 2rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.9rem 1.4rem;
+    border-radius: 8px;
+    margin: 0.4rem;
+    background: var(--accent);
+    color: black;
+    font-weight: bold;
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+section {
+    max-width: 1400px;
+    margin: auto;
+    padding: 5rem 2rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.section-text {
+    max-width: 800px;
+    color: var(--muted);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: var(--panel);
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    background: var(--panel-hover);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.roadmap {
+    background: var(--panel);
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid var(--border);
+}
+
+footer {
+    text-align: center;
+    padding: 3rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-container">
+        <a href="#">Home</a>
+        <a href="#">Renderers</a>
+        <a href="#">Gallery</a>
+        <a href="#">Tools</a>
+        <a href="#">Workflow</a>
+        <a href="#">Documentation</a>
+        <a href="#">Roadmap</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <h1>Black Hole Visualization Project</h1>
+
+        <p>
+            Browser-based black hole visualizations,
+            rendering tools, production workflows,
+            and project history.
+        </p>
+
+        <div class="buttons">
+            <a class="btn" href="#">Explore Renderers</a>
+            <a class="btn secondary" href="#">View Gallery</a>
+            <a class="btn secondary" href="#">HSI-Gen</a>
+        </div>
+    </div>
+</header>
+
+<section>
+    <h2 class="section-title">Project Overview</h2>
+
+    <p class="section-text">
+        This project began as a browser-based black hole renderer
+        and evolved into a collection of visualization tools,
+        rendering workflows, historical renderer versions,
+        and published imagery.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Renderers</h3>
+            <p>
+                Explore historical renderer versions from
+                the earliest implementations through the
+                latest experimental builds.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Gallery</h3>
+            <p>
+                Final renders, comparison sequences,
+                animations, and screenshots.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>HSI-Gen</h3>
+            <p>
+                HTML Shader Image Generator.
+                Capture deterministic PNG sequences
+                from existing browser-based renderers.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Production Pipeline</h2>
+
+    <div class="roadmap">
+<pre>
+Renderer
+    ↓
+HSI-Gen
+    ↓
+PNG Sequence
+    ↓
+Utility Scripts
+    ↓
+Video Assembly
+    ↓
+DaVinci Resolve
+    ↓
+Final Presentation
+</pre>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Project Philosophy</h2>
+
+    <p class="section-text">
+        The renderer remains the renderer.
+        HSI-Gen remains the capture system.
+        Editorial tools remain editorial tools.
+        Each component serves a distinct purpose,
+        allowing visualizations, tooling, and workflows
+        to evolve independently.
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">Current Roadmap</h2>
+
+    <div class="roadmap">
+<pre>
+v1.0  Existing Renderer
+v1.1  Photon Ring
+v1.2  Turbulent Disk
+v1.3  Gravitational Redshift
+v1.4  Background Galaxies
+v1.5  Chromatic Lensing
+v1.6  HDR Bloom
+v1.7  Volumetric Jets
+v1.8  Cinematic Cameras
+v1.9  Motion Blur
+v2.0  Dual Black Hole Mode
+</pre>
+    </div>
+</section>
+
+<footer>
+    Black Hole Visualization Project
+    <br>
+    Renderers • Tools • Workflow • Documentation
+</footer>
+
+</body>
+</html>
